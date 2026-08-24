@@ -1,0 +1,58 @@
+ARTICLE_HEADERS = [
+    "Articulo_ID",
+    "Fecha_Publicacion",
+    "Titulo",
+    "Descripcion",
+    "Fuente",
+    "URL",
+    "Pais_Origen",
+    "Codigo_Continente",
+    "Idioma",
+    "Categoria",
+    "Relevancia",
+    "Frecuencia",
+    "Impacto",
+    "Palabras_Clave",
+    "Ubicacion",
+    "Tipo_Entidad",
+    "Entidad",
+    "Cantidad",
+    "Unidad",
+    "Actor",
+    "Ubicacion_Entidad",
+    "Region",
+    "Subregion",
+    "Pais",
+    "Provincia",
+    "Distrito",
+    "Codigo_Pais",
+    "Codigo_Subdivision",
+    "Geo_Pais",
+    "Geo_Provincia",
+    "Geo_Distrito",
+    "Fecha",
+    "Dia",
+    "Semana",
+    "Quincena",
+    "Mes_Largo",
+    "Trimestre",
+    "Año",
+]
+
+ENTITY_ALIAS_HEADERS = ["Tipo_Entidad", "Alias", "Nombre_Canonico"]
+SOURCE_HEADERS = ["Nombre", "URL", "Habilitada", "Confianza"]
+GEO_HEADERS = [
+    "Pais_Completo",
+    "Pais_Origen",
+    "Codigo_Pais",
+    "Codigo_Pais_Alpha3",
+    "Codigo_Subdivision",
+    "Continente",
+    "Region",
+    "Geo",
+]
+
+DATE_HEADERS = {
+    "Fecha_Publicacion",
+    "Fecha",
+}
