@@ -9,11 +9,12 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white" alt="Python 3.12" />
-  <img src="https://img.shields.io/badge/FastAPI-backend-009688?logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/React-frontend-61DAFB?logo=react&logoColor=0b1f2a" alt="React" />
-  <img src="https://img.shields.io/badge/SQLite-local-003B57?logo=sqlite&logoColor=white" alt="SQLite" />
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-22c55e" alt="Licencia MIT" /></a>
+  <a href="https://github.com/IAZARA/Arana-web/actions/workflows/ci.yml"><img src="https://github.com/IAZARA/Arana-web/actions/workflows/ci.yml/badge.svg?branch=main" alt="Estado de CI" /></a>
+  <a href="https://github.com/IAZARA/Arana-web/blob/main/LICENSE"><img src="https://img.shields.io/github/license/IAZARA/Arana-web" alt="Licencia MIT" /></a>
+  <a href="https://github.com/IAZARA/Arana-web/blob/main/.github/workflows/ci.yml"><img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white" alt="Python 3.12" /></a>
+  <a href="https://github.com/IAZARA/Arana-web/blob/main/frontend/package.json"><img src="https://img.shields.io/badge/Node.js-20%2B-339933?logo=nodedotjs&logoColor=white" alt="Node.js 20 o posterior" /></a>
+  <a href="https://github.com/IAZARA/Arana-web/blob/main/backend/requirements.txt"><img src="https://img.shields.io/badge/FastAPI-0.115.6-009688?logo=fastapi&logoColor=white" alt="FastAPI 0.115.6" /></a>
+  <a href="https://github.com/IAZARA/Arana-web/blob/main/frontend/package.json"><img src="https://img.shields.io/badge/React-18.3.1-61DAFB?logo=react&logoColor=0b1f2a" alt="React 18.3.1" /></a>
 </p>
 
 Araña Web ayuda a seguir cualquier tema definido por la persona usuaria. Combina consultas configurables, fuentes guardadas y URLs manuales; extrae el contenido, propone datos estructurados y deja la decisión final en una bandeja de revisión humana. La aplicación corre de forma local y conserva sus datos en SQLite.
@@ -62,7 +63,7 @@ flowchart LR
 Clona el repositorio y entra en el proyecto:
 
 ```bash
-git clone https://github.com/IAZARA/arana-web.git
+git clone https://github.com/IAZARA/Arana-web.git
 cd arana-web
 ```
 
